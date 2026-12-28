@@ -1,0 +1,13 @@
+{
+  "name": "plugin-audit",
+  "label": "Plugin Audit",
+  "description": "Read only audit of the Hermes Plugin Catalog: category/tier/platform breakdowns, searchable plugin list, and snapshot policy split.",
+  "icon": "BookOpen",
+  "version": "0.1.0",
+  "tab": {
+    "path": "/plugin-audit",
+    "position": "after:fleet-capacity"
+  },
+  "entry": "dist/index.js",
+  "api": "plugin_api.py"
+}
